@@ -21,7 +21,7 @@ jobs:
 
       - name: Extract source ZIP
         run: |
-          unzip -o MyFirstMod-source-v1.0.1.zip -d project
+          unzip -o "MyFirstMod-source-v1.0.1(1).zip" -d project
           find project -name build.gradle -exec dirname {} \; > project_dir.txt
 
       - name: Build mod
